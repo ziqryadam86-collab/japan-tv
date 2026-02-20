@@ -1,0 +1,50 @@
+#EXTM3U
+
+# KATEGORI: TERRESTRIAL (GD)
+#EXTINF:-1 tvg-id="gd01" group-title="TERRESTRIAL",NHK G
+http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gd01
+#EXTINF:-1 tvg-id="gd02" group-title="TERRESTRIAL",NHK E
+http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gd02
+#EXTINF:-1 tvg-id="gd04" group-title="TERRESTRIAL",Nippon TV
+http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gd04
+#EXTINF:-1 tvg-id="gd05" group-title="TERRESTRIAL",TV Asahi
+http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gd05
+#EXTINF:-1 tvg-id="gd06" group-title="TERRESTRIAL",TBS
+http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gd06
+#EXTINF:-1 tvg-id="gd07" group-title="TERRESTRIAL",TV Tokyo
+http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gd07
+#EXTINF:-1 tvg-id="gd08" group-title="TERRESTRIAL",Fuji TV
+http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=gd08
+
+# KATEGORI: CARTOON (BS)
+#EXTINF:-1 tvg-id="bs24" group-title="CARTOON",Disney Channel
+http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs24
+
+# KATEGORI: MUSIC (BS)
+#EXTINF:-1 tvg-id="bs26" group-title="MUSIC",Space Shower TV
+http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs26
+
+# KATEGORI: SPORTS (BS)
+#EXTINF:-1 tvg-id="bs14" group-title="SPORTS",Green Channel
+http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs14
+#EXTINF:-1 tvg-id="bs18" group-title="SPORTS",J SPORTS 3
+http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs18
+#EXTINF:-1 tvg-id="bs19" group-title="SPORTS",J SPORTS 2
+http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs19
+#EXTINF:-1 tvg-id="bs20" group-title="SPORTS",WOWOW Live
+http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs20
+#EXTINF:-1 tvg-id="bs21" group-title="SPORTS",J SPORTS 3 (Motorsport)
+http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs21
+#EXTINF:-1 tvg-id="bs22" group-title="SPORTS",J SPORTS 1
+http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs22
+
+# KATEGORI: ENTERTAINMENT / MOVIE (BS)
+#EXTINF:-1 tvg-id="bs15" group-title="ENTERTAINMENT",Animax
+http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs15
+#EXTINF:-1 tvg-id="bs23" group-title="ENTERTAINMENT",Toei Channel 4K
+http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs23
+#EXTINF:-1 tvg-id="bs25" group-title="ENTERTAINMENT",BS11 Digital
+http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs25
+#EXTINF:-1 tvg-id="bs31" group-title="ENTERTAINMENT",J:COM BS
+http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs31
+
